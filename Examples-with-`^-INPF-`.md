@@ -79,7 +79,8 @@ Quick pipe example
 `24.975km`  
 `15:34:26$ `  
 
-You can try this with some value other than 99.9 (ints work fine too)
+You can try this with some value other than 99.9 (ints work fine too)  
+N.B there is a space between `PSHF` and `0` in the line wrap above
 
 
 
