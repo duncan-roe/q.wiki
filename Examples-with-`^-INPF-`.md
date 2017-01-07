@@ -56,7 +56,7 @@ Explanation
 `n13000 4^J - define macro 13000 (floating memory location 0) to be 4. (Later, we want to divide by 4)`  
 `^<PSHF 0>  - push the contents of floating memory location 0 to F`  
 `a^J     - Append (command)`  
-`   42meters^J - 1st appended line is 3 spaces + string "42metres"`  
+`   42meters^J - 1st appended line is 3 spaces + string "42meters"`  
 `^[      - Escape character (ends appending)`  
 `m1^J    - Modify line 1`  
 `^<INPF> - push next value on line to F ******************************`  
